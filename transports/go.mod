@@ -247,3 +247,8 @@ require (
 )
 
 replace github.com/mark3labs/mcp-go => github.com/maximhq/mcp-go v0.0.0-20261227145542-f1c2d6327ed4
+
+// NeuBird custom build: compile the local core/ (this release's core plus the
+// NeuBird-carried maximhq/bifrost fixes) instead of the published core module.
+// Every other module keeps its pinned version from the Go proxy.
+replace github.com/maximhq/bifrost/core => ../core
